@@ -1,5 +1,5 @@
 [project]
 name = "csv-profiler-cli"
-version = "0.3.3"
+version = "0.4.4"
 description = "Fast column type inference, null-rate, and quantile profiler"
 requires-python = ">=3.11"
